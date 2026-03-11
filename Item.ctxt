@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Item
+comment0.text=\r\n\ \ @aisyawnz\r\n
+comment1.params=
+comment1.target=void\ act()
+comment2.params=speed
+comment2.target=void\ gerak(int)
+comment3.params=
+comment3.target=void\ hilang()
+numComments=4
